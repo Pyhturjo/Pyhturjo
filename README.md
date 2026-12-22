@@ -1,174 +1,86 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Pial%20Sarker%20Turjo&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=quietly%20building%20great%20things.&descAlignY=58&descSize=20&descColor=adbac7"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:306998,100:4B8BBE&height=180&section=header&text=Pial%20Sarker%20Turjo&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Python%20Backend%20Developer&descAlignY=58&descSize=20&descColor=FFD43B" alt="Pial Sarker Turjo, Python Backend Developer"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&size=18&duration=2600&pause=900&color=FF6EC7&center=true&vCenter=true&width=680&lines=MERN+Stack+%7C+Python+%7C+DSA+%7C+AI%2FML+explorer;still+awake.+still+coding.+%F0%9F%8C%99;one+commit+closer+every+day.;open+to+cool+opportunities+%F0%9F%91%80)](https://git.io/typing-svg)
+**Computer Science graduate focused on Python, REST APIs and databases**
+
+🇧🇩 Bangladesh → 🇩🇪 Germany &nbsp;|&nbsp; 🎯 Looking for a **Working Student (Werkstudent)** role in backend development
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/turjosarker)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:turjosarker1999@gmail.com)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="55%" valign="top">
+## 👋 About Me
 
-## 🧑‍💻 About
+I'm a B.Tech Computer Science graduate (2025) specialising in backend development with Python. I came to it through full-stack JavaScript, so I have worked on both sides of an API: designing the endpoints and building the frontend that uses them.
 
-```js
-const turjo = {
-  name     : "Pial Sarker Turjo",
-  location : "Bangladesh 🇧🇩",
-  edu      : "B.Tech CS — 2025 🎓",
-  status   : "open to opportunities 👀",
-
-  building : [
-    "Full stack apps (MERN)",
-    "DSA solutions in Python",
-    "tiny AI/ML experiments 🌱",
-  ],
-
-  motto: "ship it. learn from it. rebuild it.",
-  online: true,
-};
-```
-
-</td>
-<td width="45%" align="center" valign="middle">
-
-```
- ╔══════════════════════════╗
- ║  💻  currently at desk   ║
- ║  🎧  headphones on       ║
- ║  ☕  coffee: full        ║
- ║  🐛  bugs: being fixed   ║
- ║  📦  commits: shipping   ║
- ╚══════════════════════════╝
-```
-
-> *"The best way to predict the future*
-> *is to build it."*
-
-</td>
-</tr>
-</table>
-
----
-
-## 🔥 What I'm Working On
-
-```
-▸  Building MERN stack projects from scratch ················· active
-▸  Grinding DSA problems in Python daily ···················· active
-▸  Exploring AI / ML fundamentals ··························· just started 🌱
-▸  Reading source code of open-source projects ·············· ongoing
-▸  Turning ideas into deployed apps ························· always
-```
+- 🐍 **Focus:** Python backend development, REST APIs and database design
+- 🧩 **Practice:** data structures and algorithms in Python
+- 🌱 **Learning now:** FastAPI, PostgreSQL, Docker and automated testing
+- 🇩🇪 **Next step:** moving to Germany and joining a team as a working student
 
 ---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+**Languages**
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 **Backend & Database**
 
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Languages & Tools**
+**Tools**
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
-**Exploring 🌱**
+**Frontend**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-</div>
+**Currently Learning 🌱**
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=turjosarker&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0d1117&title_color=FF6EC7&icon_color=FF6EC7&text_color=adbac7" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=turjosarker&theme=radical&hide_border=true&background=0d1117&stroke=FF6EC7&ring=FF6EC7&fire=FFD700&currStreakLabel=FF6EC7&sideLabels=adbac7&dates=adbac7" height="170"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=turjosarker&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF6EC7&text_color=adbac7&langs_count=8" height="150"/>
-</div>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ---
 
 ## 🚀 Projects
 
-> 🔨 Actively building. Links dropping soon — watch the repos.
+| Project | What it is | Stack | Status |
+|---------|------------|-------|--------|
+| **DSA Practice Vault** | Solutions to data structure and algorithm problems | Python | In progress |
+| **E-commerce App** | Full-stack online shop | Node.js, Express, MongoDB, React | In progress |
+| **Blog Platform** | Blogging app with user authentication | Node.js, Express, MongoDB, React | In progress |
 
-| # | Project | Stack | Status |
-|---|---------|-------|--------|
-| 01 | 🌐 Portfolio Website | HTML · CSS · JS | 🔗 coming soon |
-| 02 | 🛒 Ecommerce App | MongoDB · Express · React · Node | 🔗 coming soon |
-| 03 | ✍️ Blog Platform | MERN + Auth | 🔗 coming soon |
-| 04 | 🧮 DSA Practice Vault | Python | 🔗 coming soon |
+📂 [Browse all my repositories](https://github.com/turjosarker?tab=repositories)
 
 ---
 
-## 📈 Contribution Graph
+## 📈 GitHub Activity
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=turjosarker&bg_color=0d1117&color=FF6EC7&line=FF6EC7&point=FFD700&area=true&area_color=FF6EC7&hide_border=true)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=turjosarker&bg_color=0d1117&color=adbac7&line=4B8BBE&point=FFD43B&area=true&area_color=306998&hide_border=true" alt="GitHub contribution graph" width="100%"/>
 
 </div>
 
 ---
 
-## 🧠 Skill Progress
+## 📫 Get in Touch
 
-```
-MERN Stack        ████████████████░░░  82%  🔥
-DSA in Python     ██████████████░░░░░  70%  📈
-REST APIs         ████████████░░░░░░░  62%  🔧
-System Design     ██████░░░░░░░░░░░░░  30%  📖
-AI / ML Basics    ████░░░░░░░░░░░░░░░  18%  🌱
-Open Source       ██░░░░░░░░░░░░░░░░░  10%  👀
-```
+I'm open to working student roles in Germany, on site or hybrid. The best way to reach me is by [email](mailto:turjosarker1999@gmail.com) or on [LinkedIn](https://linkedin.com/in/turjosarker).
 
----
-
-## 📫 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/turjosarker)
-[![Gmail](https://img.shields.io/badge/Gmail-drop%20a%20line-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:turjosarker1999@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-coming%20soon-FF6EC7?style=for-the-badge&logo=firefox&logoColor=white)](#)
-
-![Visitors](https://komarev.com/ghpvc/?username=turjosarker&color=FF6EC7&style=flat-square&label=profile+views)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=still+building.+always+learning.&fontSize=22&fontColor=adbac7&animation=twinkling&fontAlignY=65"/>
-
-</div>
+> 🇩🇪 *Ich suche eine Werkstudentenstelle in der Backend-Entwicklung mit Python und freue mich über Ihre Nachricht.*
