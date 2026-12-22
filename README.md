@@ -1,13 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:306998,100:4B8BBE&height=180&section=header&text=Pial%20Sarker%20Turjo&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Python%20Backend%20Developer&descAlignY=58&descSize=20&descColor=FFD43B" alt="Pial Sarker Turjo, Python Backend Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:306998,100:4B8BBE&height=210&section=header&text=Pial%20Sarker%20Turjo&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20with%20a%20Python%20Backend%20Focus&descAlignY=57&descSize=19&descColor=FFD43B&animation=fadeIn" width="100%" alt="Pial Sarker Turjo, Full-Stack Developer with a Python Backend Focus"/>
 
-**Computer Science graduate focused on Python, REST APIs and databases**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=4B8BBE&center=true&vCenter=true&width=640&height=45&lines=Python+backend+and+REST+APIs;React+and+Node.js+full-stack+apps;Looking+for+a+Werkstudent+role+in+Germany" alt="Python backend and REST APIs. React and Node.js full-stack apps. Looking for a Werkstudent role in Germany."/>
 
-🇧🇩 Bangladesh → 🇩🇪 Germany &nbsp;|&nbsp; 🎯 Looking for a **Working Student (Werkstudent)** role in backend development
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/turjosarker)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:turjosarker1999@gmail.com)
+[![Repositories](https://img.shields.io/badge/Repositories-306998?style=for-the-badge&logo=github&logoColor=white)](https://github.com/turjosarker?tab=repositories)
+
+🇧🇩 **Bangladesh** → 🇩🇪 **Germany** &nbsp;•&nbsp; 🎯 **Open to Working Student (Werkstudent) roles**
 
 </div>
 
@@ -15,57 +18,131 @@
 
 ## 👋 About Me
 
-I'm a B.Tech Computer Science graduate (2025) specialising in backend development with Python. I came to it through full-stack JavaScript, so I have worked on both sides of an API: designing the endpoints and building the frontend that uses them.
+I'm a Computer Science graduate who builds web applications from database to user interface. I work with **Python** and **Node.js** on the backend and **React** on the frontend, and backend development is where I want to go deepest.
 
-- 🐍 **Focus:** Python backend development, REST APIs and database design
-- 🧩 **Practice:** data structures and algorithms in Python
-- 🌱 **Learning now:** FastAPI, PostgreSQL, Docker and automated testing
-- 🇩🇪 **Next step:** moving to Germany and joining a team as a working student
+```python
+class Developer:
+    name      = "Pial Sarker Turjo"
+    education = "B.Tech in Computer Science (2025)"
+    focus     = ["Python backend", "REST APIs", "Full-stack web apps"]
+    learning  = ["TypeScript", "FastAPI", "PostgreSQL", "Docker"]
+    looking   = "Working student role in Germany"
+    motto     = "Ship it. Learn from it. Rebuild it."
+```
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+<table>
+<tr>
+<td align="center" width="50%">
 
-**Backend & Database**
+**💻 Programming Languages**
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,js,c" alt="Python, JavaScript, C"/>
 
-**Tools**
+<sub>Python • JavaScript • C</sub>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+</td>
+<td align="center" width="50%">
 
-**Frontend**
+**⚙️ Backend & Database**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express, MongoDB"/>
 
-**Currently Learning 🌱**
+<sub>Node.js • Express • MongoDB • REST APIs</sub>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+**🎨 Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" alt="React, HTML, CSS, Tailwind CSS, Bootstrap"/>
+
+<sub>React • HTML • CSS • Tailwind CSS • Bootstrap</sub>
+
+</td>
+<td align="center" width="50%">
+
+**🧰 Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma" alt="Git, GitHub, Postman, VS Code, Figma"/>
+
+<sub>Git • GitHub • Postman • VS Code • Figma</sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+
+**🌱 Currently Learning**
+
+<img src="https://skillicons.dev/icons?i=ts,fastapi,postgres,docker,githubactions" alt="TypeScript, FastAPI, PostgreSQL, Docker, GitHub Actions"/>
+
+<sub>TypeScript • FastAPI • PostgreSQL • Docker • GitHub Actions</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
 ## 🚀 Projects
 
-| Project | What it is | Stack | Status |
-|---------|------------|-------|--------|
-| **DSA Practice Vault** | Solutions to data structure and algorithm problems | Python | In progress |
-| **E-commerce App** | Full-stack online shop | Node.js, Express, MongoDB, React | In progress |
-| **Blog Platform** | Blogging app with user authentication | Node.js, Express, MongoDB, React | In progress |
+<table>
+<tr>
+<td width="33%" valign="top">
 
-📂 [Browse all my repositories](https://github.com/turjosarker?tab=repositories)
+### 🛒 E-commerce App
+
+Full-stack online shop with a React frontend and a Node.js API.
+
+`React` `Node.js` `Express` `MongoDB`
+
+🔨 *In progress*
+
+</td>
+<td width="33%" valign="top">
+
+### ✍️ Blog Platform
+
+Full-stack blogging app with user authentication.
+
+`React` `Node.js` `Express` `MongoDB`
+
+🔨 *In progress*
+
+</td>
+<td width="33%" valign="top">
+
+### 🧮 DSA Practice Vault
+
+Data structure and algorithm problems solved in Python.
+
+`Python` `Algorithms`
+
+🔨 *In progress*
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🗣️ Languages
+
+| Language | Level |
+|----------|-------|
+| 🇧🇩 Bangla | Native |
+| 🇬🇧 English | Working language |
+| 🇩🇪 German | Learning |
 
 ---
 
@@ -73,14 +150,22 @@ I'm a B.Tech Computer Science graduate (2025) specialising in backend developmen
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=turjosarker&bg_color=0d1117&color=adbac7&line=4B8BBE&point=FFD43B&area=true&area_color=306998&hide_border=true" alt="GitHub contribution graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=turjosarker&bg_color=0d1117&color=adbac7&line=4B8BBE&point=FFD43B&area=true&area_color=306998&hide_border=true" width="100%" alt="GitHub contribution graph"/>
 
 </div>
 
 ---
 
-## 📫 Get in Touch
+<div align="center">
 
-I'm open to working student roles in Germany, on site or hybrid. The best way to reach me is by [email](mailto:turjosarker1999@gmail.com) or on [LinkedIn](https://linkedin.com/in/turjosarker).
+## 📫 Let's Work Together
 
-> 🇩🇪 *Ich suche eine Werkstudentenstelle in der Backend-Entwicklung mit Python und freue mich über Ihre Nachricht.*
+I'm looking for a working student role in **backend or full-stack development** in Germany.
+
+*Ich suche eine Werkstudentenstelle in der Backend- oder Full-Stack-Entwicklung und freue mich über Ihre Nachricht.*
+
+[![Write me an email](https://img.shields.io/badge/Write_me_an_email-306998?style=for-the-badge&logo=gmail&logoColor=white)](mailto:turjosarker1999@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B8BBE,50:306998,100:0d1117&height=110&section=footer" width="100%" alt=""/>
+
+</div>
