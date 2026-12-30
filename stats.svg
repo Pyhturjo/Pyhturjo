@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-label="0 contributions in the last 26 weeks, and most used languages">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-label="51 contributions in the last 26 weeks, and most used languages">
 <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3e7cf}.s{fill:#9cc3c4}.b{transform-box:fill-box;transform-origin:bottom;animation:u .7s ease-out backwards}.h{transform-box:fill-box;transform-origin:left;animation:w .8s ease-out backwards}@keyframes u{from{transform:scaleY(0)}}@keyframes w{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="840" height="300" rx="16" fill="#10292f"/>
-<text x="44" y="78" font-size="46" font-weight="700">0</text>
+<text x="44" y="78" font-size="46" font-weight="700">51</text>
 <text class="s" x="44" y="108" font-size="19">contributions in 26 weeks</text>
 <rect class="b" style="animation-delay:0.00s" x="44" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
 <rect class="b" style="animation-delay:0.03s" x="60" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
@@ -15,9 +15,9 @@
 <rect class="b" style="animation-delay:0.27s" x="188" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
 <rect class="b" style="animation-delay:0.30s" x="204" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
 <rect class="b" style="animation-delay:0.33s" x="220" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
-<rect class="b" style="animation-delay:0.36s" x="236" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
-<rect class="b" style="animation-delay:0.39s" x="252" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
-<rect class="b" style="animation-delay:0.42s" x="268" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.36s" x="236" y="234.8" width="11" height="21.2" rx="2" fill="#ff8f66"/>
+<rect class="b" style="animation-delay:0.39s" x="252" y="241.9" width="11" height="14.1" rx="2" fill="#ff8f66"/>
+<rect class="b" style="animation-delay:0.42s" x="268" y="136.0" width="11" height="120.0" rx="2" fill="#ff8f66"/>
 <rect class="b" style="animation-delay:0.45s" x="284" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
 <rect class="b" style="animation-delay:0.48s" x="300" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
 <rect class="b" style="animation-delay:0.51s" x="316" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
@@ -27,8 +27,11 @@
 <rect class="b" style="animation-delay:0.63s" x="380" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
 <rect class="b" style="animation-delay:0.66s" x="396" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
 <rect class="b" style="animation-delay:0.69s" x="412" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
-<rect class="b" style="animation-delay:0.72s" x="428" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
-<rect class="b" style="animation-delay:0.75s" x="444" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.72s" x="428" y="157.2" width="11" height="98.8" rx="2" fill="#ff8f66"/>
+<rect class="b" style="animation-delay:0.75s" x="444" y="150.1" width="11" height="105.9" rx="2" fill="#ff8f66"/>
 <text x="520" y="62" font-size="22" font-weight="700">Languages</text>
-<text class="s" x="520" y="104" font-size="19">Filled by my next push</text>
+<text x="520" y="100" font-size="19">HTML</text><text class="s" x="796" y="100" font-size="19" text-anchor="end">57%</text><rect x="520" y="110" width="276" height="8" rx="4" fill="#2b4b52"/><rect class="h" x="520" y="110" width="156.5" height="8" rx="4" fill="#6fc7d6"/>
+<text x="520" y="148" font-size="19">CSS</text><text class="s" x="796" y="148" font-size="19" text-anchor="end">32%</text><rect x="520" y="158" width="276" height="8" rx="4" fill="#2b4b52"/><rect class="h" x="520" y="158" width="89.4" height="8" rx="4" fill="#6fc7d6"/>
+<text x="520" y="196" font-size="19">JavaScript</text><text class="s" x="796" y="196" font-size="19" text-anchor="end">9%</text><rect x="520" y="206" width="276" height="8" rx="4" fill="#2b4b52"/><rect class="h" x="520" y="206" width="23.9" height="8" rx="4" fill="#6fc7d6"/>
+<text x="520" y="244" font-size="19">Python</text><text class="s" x="796" y="244" font-size="19" text-anchor="end">2%</text><rect x="520" y="254" width="276" height="8" rx="4" fill="#2b4b52"/><rect class="h" x="520" y="254" width="8.0" height="8" rx="4" fill="#6fc7d6"/>
 </svg>
