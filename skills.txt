@@ -1,0 +1,8 @@
+# Add * after a skill when you start using it. The picture updates by itself.
+Languages: Python*, JavaScript*, SQL, TypeScript
+Backend: FastAPI, Pydantic, SQLAlchemy, Alembic, Redis
+Database: PostgreSQL
+Frontend: HTML*, CSS*, React, Next.js
+Testing: pytest
+DevOps: Git*, GitHub*, Docker, GitHub Actions, Linux
+Cloud, AI: AWS, Azure, LLM APIs

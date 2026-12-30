@@ -1,4 +1,7 @@
-"""Draws stats.svg from real GitHub data. GitHub Actions runs it every day."""
+"""Draws stats.svg from real GitHub data and skills.svg from skills.txt.
+
+GitHub Actions runs it every day and after every push.
+"""
 
 import json
 import os
@@ -90,7 +93,55 @@ def draw(weeks, languages):
     return "\n".join(parts) + "\n"
 
 
+def read_skills(text):
+    """Turn skills.txt into (group, [(skill, using_now), ...]) pairs."""
+    groups = []
+    for line in text.splitlines():
+        if ":" not in line or line.startswith("#"):
+            continue
+        group, names = line.split(":", 1)
+        skills = [name.strip() for name in names.split(",") if name.strip()]
+        groups.append((group.strip(), [(name.rstrip("*"), name.endswith("*")) for name in skills]))
+    return groups
+
+
+def draw_skills(groups):
+    body = []
+    y = 104
+    for group, skills in groups:
+        body.append(f'<text class="s" x="44" y="{y + 26}" font-size="19">{escape(group)}</text>')
+        x = 200
+        for name, using_now in skills:
+            width = 11.5 * len(name) + 30
+            if x + width > 800:
+                x, y = 200, y + 50
+            kind = "on" if using_now else "off"
+            body.append(
+                f'<rect class="{kind}" x="{x}" y="{y}" width="{width}" height="38" rx="8"/>'
+                f'<text class="t{kind}" x="{x + width / 2}" y="{y + 26}" font-size="19" text-anchor="middle">{escape(name)}</text>'
+            )
+            x += width + 12
+        y += 60
+    height = y + 16
+    head = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 {height}" role="img" aria-label="My skills">',
+        "<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3e7cf}"
+        ".s{fill:#9cc3c4}.on{fill:#f2c14e}.ton{fill:#10292f;font-weight:700}"
+        ".off{fill:none;stroke:#5d8a90;stroke-width:2}</style>",
+        f'<rect width="840" height="{height}" rx="16" fill="#10292f"/>',
+        '<text x="44" y="62" font-size="26" font-weight="700">Skills</text>',
+        '<rect class="on" x="484" y="45" width="20" height="20" rx="5"/><text x="514" y="62" font-size="18">using now</text>',
+        '<rect class="off" x="650" y="46" width="18" height="18" rx="5"/><text x="680" y="62" font-size="18">up next</text>',
+    ]
+    return "\n".join(head + body + ["</svg>"]) + "\n"
+
+
 if __name__ == "__main__":
+    with open("skills.txt", encoding="utf-8") as file:
+        groups = read_skills(file.read())
+    with open("skills.svg", "w", encoding="utf-8") as file:
+        file.write(draw_skills(groups))
+
     login = os.environ["GITHUB_REPOSITORY_OWNER"]
     user = fetch(login, os.environ["GITHUB_TOKEN"])
     with open("stats.svg", "w", encoding="utf-8") as file:
