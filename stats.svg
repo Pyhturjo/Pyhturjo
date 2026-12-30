@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-label="0 contributions in the last 26 weeks, and most used languages">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3e7cf}.s{fill:#9cc3c4}.b{transform-box:fill-box;transform-origin:bottom;animation:u .7s ease-out backwards}.h{transform-box:fill-box;transform-origin:left;animation:w .8s ease-out backwards}@keyframes u{from{transform:scaleY(0)}}@keyframes w{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="840" height="300" rx="16" fill="#10292f"/>
+<text x="44" y="78" font-size="46" font-weight="700">0</text>
+<text class="s" x="44" y="108" font-size="19">contributions in 26 weeks</text>
+<rect class="b" style="animation-delay:0.00s" x="44" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.03s" x="60" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.06s" x="76" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.09s" x="92" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.12s" x="108" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.15s" x="124" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.18s" x="140" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.21s" x="156" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.24s" x="172" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.27s" x="188" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.30s" x="204" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.33s" x="220" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.36s" x="236" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.39s" x="252" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.42s" x="268" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.45s" x="284" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.48s" x="300" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.51s" x="316" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.54s" x="332" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.57s" x="348" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.60s" x="364" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.63s" x="380" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.66s" x="396" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.69s" x="412" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.72s" x="428" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<rect class="b" style="animation-delay:0.75s" x="444" y="252.0" width="11" height="4.0" rx="2" fill="#2b4b52"/>
+<text x="520" y="62" font-size="22" font-weight="700">Languages</text>
+<text class="s" x="520" y="104" font-size="19">Filled by my next push</text>
+</svg>

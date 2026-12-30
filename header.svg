@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" role="img" aria-label="Pyhturjo, Python backend. Open branches: webhook-rescue, work-hours, invoice-guard.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3e7cf}
+.l{fill:none;stroke-width:5;stroke-linecap:round;stroke-dasharray:700;animation:d 1.6s ease-out backwards}
+.n{animation:p .4s ease-out backwards}
+.pulse{transform-origin:610px 262px;animation:q 2.4s ease-in-out 2.4s infinite}
+@keyframes d{from{stroke-dashoffset:700}}
+@keyframes p{from{opacity:0}}
+@keyframes q{50%{transform:scale(1.35)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="840" height="320" rx="16" fill="#10292f"/>
+<text x="44" y="100" font-size="62" font-weight="700">Pyhturjo</text>
+<text x="46" y="140" font-size="25" style="fill:#9cc3c4">Python backend</text>
+<path class="l" stroke="#f3e7cf" d="M48 262H610"/>
+<path class="l" stroke="#ff8f66" style="animation-delay:.7s" d="M370 262C420 262 400 84 450 84H610"/>
+<path class="l" stroke="#f2c14e" style="animation-delay:.9s" d="M440 262C485 262 465 142 510 142H610"/>
+<path class="l" stroke="#6fc7d6" style="animation-delay:1.1s" d="M510 262C550 262 530 202 570 202H610"/>
+<g fill="#10292f" stroke-width="5">
+<g stroke="#f3e7cf"><circle cx="48" cy="262" r="9"/><circle cx="170" cy="262" r="9"/><circle cx="280" cy="262" r="9"/><circle cx="370" cy="262" r="9"/><circle cx="440" cy="262" r="9"/><circle cx="510" cy="262" r="9"/></g>
+<circle class="n" style="animation-delay:1.8s" stroke="#ff8f66" cx="610" cy="84" r="9"/>
+<circle class="n" style="animation-delay:2s" stroke="#f2c14e" cx="610" cy="142" r="9"/>
+<circle class="n" style="animation-delay:2.2s" stroke="#6fc7d6" cx="610" cy="202" r="9"/>
+<circle class="pulse" fill="#f3e7cf" cx="610" cy="262" r="10"/>
+</g>
+<g font-size="22"><text x="634" y="91">webhook-rescue</text><text x="634" y="149">work-hours</text><text x="634" y="209">invoice-guard</text><text x="634" y="269" font-weight="700">main</text></g>
+</svg>

@@ -1,9 +1,13 @@
-$ git log --graph --all --oneline
+<img src="header.svg" width="100%" alt="Pyhturjo, Python backend. Open branches: webhook-rescue, work-hours, invoice-guard.">
 
-* a4f0e27 (germany)       start my studies, April 2027
-| * 7c19d3b (invoice-guard) check e-invoices before anyone pays them
-|/
-| * 5e82b60 (work-hours)    warn students before they break work limits
-|/
-* 1b7e94c (HEAD -> main)  learn Python every day, push what I build
-* 0000001                 print("hello, world")
+I like backends that check their own work. Each open branch is a project I haven't merged yet:
+
+- **invoice-guard** catches bad e-invoices before anyone pays them
+- **work-hours** counts shifts and warns before a limit is broken
+- **webhook-rescue** delivers every message, even after a crash
+
+**Focus:** Python, FastAPI, PostgreSQL, Docker
+
+<img src="stats.svg" width="100%" alt="My weekly GitHub contributions and most used languages, updated every day">
+
+<!-- SPOTIFY: replace this line with your Spotify card code -->
